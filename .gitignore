@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+backend/public/build/
+backend/public/hot
+
+# Logs & caches
+*.log
+storage/logs/*.log
+backend/storage/logs/*.log
+.phpunit.cache/
+.phpunit.result.cache
+coverage/
+
+# Local SQLite databases
+*.sqlite
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+
+# SonarQube / Static analysis
+.scannerwork/
+
+# IDE & OS files
+.vscode/
+.idea/
+.fleet/
+.DS_Store
+Thumbs.db
+*.sw?
+*.suo
